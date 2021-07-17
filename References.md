@@ -12,4 +12,9 @@ When I tried to commit code changes from VS Code I had to setup git with my emai
 
 
 ## Markdown
+
+[Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+Show Markdown preview to the side in VS Code (Ctrl+K V)
