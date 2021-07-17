@@ -18,3 +18,7 @@ When I tried to commit code changes from VS Code I had to setup git with my emai
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 Show Markdown preview to the side in VS Code (Ctrl+K V)
+
+## OpenCV
+
+To install OpenCV using conda: `conda install -c conda-forge opencv`
