@@ -22,3 +22,5 @@ Show Markdown preview to the side in VS Code (Ctrl+K V)
 ## OpenCV
 
 To install OpenCV using conda: `conda install -c conda-forge opencv`
+
+To reset camera: `sudo modprobe -r uvcvideo && sudo modprobe uvcvideo`
